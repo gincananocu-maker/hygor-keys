@@ -10,4 +10,4 @@
 # Revoke: delete the row and commit. The app re-reads this file on every launch
 # and every 15 minutes while it runs.
 
-6f3b86096cd9d21fd1796ebfdb017ae20cf8ded6acb532569428c713262feaa5 | exp=never | hwid=* | note=owner
+6f3b86096cd9d21fd1796ebfdb017ae20cf8ded6acb532569428c713262feaa5 | exp=never | hwid=S-1-5-21-2740592169-75802489-3014403209-1001 | note=owner
