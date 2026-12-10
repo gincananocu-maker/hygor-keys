@@ -9,15 +9,3 @@
 #   hwid : * (any machine) or S-1-5-21-...
 # Revoke: delete the row and commit. The app re-reads this file on every launch
 # and every 15 minutes while it runs.
-
-6f3b86096cd9d21fd1796ebfdb017ae20cf8ded6acb532569428c713262feaa5 | exp=never | hwid=* | note=owner
-98f629f72b1eab9a45c8cf8111c1e02ed6442d5c5b0e92989d504b74d0f3dcf6 | exp=never | hwid=*
-50c6106c9c329ed574cfdca3500e2ba7187ce02863221f45077daa2fe8ec0f38 | exp=never | hwid=*
-6fe2cf1a7264120860fa2206c7b25fc8ce2617a919f298d5d5abdd77c4f7b83c | exp=never | hwid=*
-f3f3ba07deaa934c844ad319aed2d86b3fdd6b99823a7507789d77b143e0683d | exp=never | hwid=*
-1f48d6ef7153146ab22f170f10c02e8d4cf552fe4258cafe3fa75b3d8b9ddd4d | exp=never | hwid=*
-0de7ef33cec548c7d07d0da093854ebbd840c8915f004eec487e24c3fff6915f | exp=never | hwid=*
-fc9a8507a0a406c02c1170748b7f9b6cefe635b54b7a2cf01670707c1cf2b2ab | exp=never | hwid=*
-49a01cc1ea3eb24fd30c3844c842c432c26266385484756fbe80ed259cd9f1c2 | exp=never | hwid=*
-35083d46e8120e4c3773d57cf1d87a3eb8abc52e62eb5ffec3d5e1ccb9cbfb32 | exp=never | hwid=*
-bb2ccc0262dbe73cf03a7cad102d7ae29f36372ebaae4737539728be5a5df6ae | exp=never | hwid=*
