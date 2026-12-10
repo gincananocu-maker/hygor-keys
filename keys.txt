@@ -11,5 +11,4 @@
 # and every 15 minutes while it runs.
 
 6f3b86096cd9d21fd1796ebfdb017ae20cf8ded6acb532569428c713262feaa5 | exp=never | hwid=* | note=owner
-ce0dde3cf3dd5f8c104a4d50b7db3f96c16d4a57f97bff333722d99d08b33320 | exp=2027-01-09 | hwid=* | note=teste
 787a1bd5fdc871757f6b2401a50a97928d89242e658344b4cd34f125815125c5 | exp=2027-01-09 | hwid=* | note=teste
