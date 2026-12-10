@@ -1,0 +1,13 @@
+# Hygor Spoofer - license keys
+#
+# Only SHA-256 hashes are stored here. Reading this file does not reveal any
+# working key: the app normalizes the typed key to uppercase A-Z0-9, hashes it
+# and compares the digest against the rows below.
+#
+# Format: <sha256> | exp=<when> | hwid=<machine> | note=<free text>
+#   exp  : never | 2027-01-31 | 2027-01-31 14:30 | unix seconds
+#   hwid : * (any machine) or S-1-5-21-...
+# Revoke: delete the row and commit. The app re-reads this file on every launch
+# and every 15 minutes while it runs.
+
+6f3b86096cd9d21fd1796ebfdb017ae20cf8ded6acb532569428c713262feaa5 | exp=never | hwid=* | note=owner
